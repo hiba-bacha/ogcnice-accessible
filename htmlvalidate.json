@@ -1,0 +1,27 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-inline-style": "off",
+    "long-title": "off",
+    "no-trailing-whitespace": "off",
+    "require-sri": "off",
+    "no-dup-class": "off",
+    "attribute-boolean-style": "off",
+    "attribute-empty-style": "off",
+    "void-style": "off",
+    "attr-quotes": "off",
+    "no-raw-characters": "off",
+    "no-conditional-comment": "off",
+    "doctype-style": "off",
+    "script-type": "off",
+    "prefer-native-element": "off",
+    "prefer-button": "off",
+    "no-implicit-button-type": "off",
+    "svg-focusable": "off",
+    "allowed-links": "off",
+    "no-style-tag": "off",
+    "text-content": "off",
+    "tel-non-breaking": "off",
+    "no-redundant-role": "off"
+  }
+}

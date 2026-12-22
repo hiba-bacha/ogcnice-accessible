@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OGC Nice – Page d'accueil : version originale et version accessible</title>
+  <style>
+    body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #f0f0f0; color: #111; line-height: 1.5; }
+    header { background: #c00; color: #fff; padding: 1.5rem 1rem; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    main { max-width: 56rem; margin: 2rem auto; padding: 0 1rem; }
+    .cards { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); list-style: none; padding: 0; }
+    .card { background: #fff; border-top: 6px solid #000; padding: 1.25rem; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+    .card.ok { border-top-color: #c00; }
+    .card h2 { margin-top: 0; font-size: 1.2rem; }
+    .btn { display: inline-block; margin-top: .5rem; padding: .6rem 1.1rem; background: #000; color: #fff; font-weight: 700; text-decoration: none; }
+    .card.ok .btn { background: #c00; }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid #fff; box-shadow: 0 0 0 6px #c00; }
+    footer { text-align: center; font-size: .9rem; color: #444; padding: 2rem 1rem; }
+    footer a { color: #111; }
+  </style>
+</head>
+<body>
+  <header><h1>OGC Nice – page d'accueil : originale vs accessible</h1></header>
+  <main>
+    <p>Projet d'accessibilité numérique (RGAA 4.1.2), Master 2 IHM – Polytech Nice Sophia. Choisissez la version à ouvrir ; les deux utilisent les mêmes ressources pour une comparaison fidèle.</p>
+    <ul class="cards">
+      <li class="card">
+        <h2>Version originale</h2>
+        <p>Sauvegarde de la page telle qu'auditée : logo sans alternative, liens vides, menu hamburger inaccessible au clavier, contrastes insuffisants…</p>
+        <a class="btn" href="OGC%20Nice%20_%20Site%20officiel%20du%20club%20_%20OGCNICE.COM.htm">Ouvrir la version originale</a>
+      </li>
+      <li class="card ok">
+        <h2>Version accessible</h2>
+        <p>Même page, même design : alternatives textuelles, menu accessible (bouton, Échap, focus), titres structurés, contrastes corrigés, lien d'évitement, agenda lisible à 200 %.</p>
+        <a class="btn" href="OGC%20Nice%20-%20Accueil%20accessible.html">Ouvrir la version accessible</a>
+      </li>
+    </ul>
+    <p>Le détail des corrections et des vérifications : <a href="REMEDIATION.md">REMEDIATION.md</a> · Instructions de test : <a href="README.md">README.md</a>.</p>
+  </main>
+  <footer>Prototype universitaire – les contenus et marques appartiennent à l'OGC Nice.</footer>
+</body>
+</html>
